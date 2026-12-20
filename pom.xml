@@ -41,7 +41,7 @@
         <profile>
             <id>loxtest</id>
             <properties>
-                <exec.mainClass>io.github.yoriyuki.jlox.LoxTestRunner</exec.mainClass>
+                <exec.mainClass>loxtest.LoxTestRunner</exec.mainClass>
             </properties>
         </profile>
     </profiles>

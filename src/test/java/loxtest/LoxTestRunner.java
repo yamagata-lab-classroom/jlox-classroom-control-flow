@@ -1,4 +1,4 @@
-package io.github.yoriyuki.jlox;
+package loxtest;
 import java.io.*;
 import java.util.*;
 import java.io.IOException;
@@ -124,7 +124,7 @@ public class LoxTestRunner {
         boolean passed = true;
 
         for (int i = 0; i < min; i++) {
-            if (!output.get(i).contains(expectation.expectedLines.get(i))) {
+            if (!output.get(i).equals(expectation.expectedLines.get(i))) {
                 passed = false;
                 System.out.println("Mismatch at line " + i);
                 System.out.println("Expected: " + expectation.expectedLines.get(i));

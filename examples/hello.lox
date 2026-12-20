@@ -1,3 +1,0 @@
-print "名前を入力してください";
-var name = read_string();
-print "こんにちは、" + name + "さん";

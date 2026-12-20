@@ -1,15 +1,11 @@
-This repository combines code from three sources. All of it is distributed
+This repository combines code from two sources. All of it is distributed
 under the MIT License below.
 
-- src/main/java/com/craftinginterpreters/, test/, benchmark/
+- src/main/java/com/craftinginterpreters/, test/
   From "Crafting Interpreters" (https://github.com/munificent/craftinginterpreters).
   In that repository, files with the extensions .java and .lox are under the
   MIT License; only such files are included here.
   Copyright (c) 2015 Robert Nystrom
-
-- src/main/java/be/guldentops/, src/test/java/be/guldentops/
-  A Java implementation of jlox by Geert Guldentops.
-  Copyright (c) 2019 Geert Guldentops
 
 - All other files, and the changes made to the files above
   Copyright (c) 2025-2026 Yoriyuki Yamagata
