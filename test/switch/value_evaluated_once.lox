@@ -1,0 +1,8 @@
+var i = 0;
+switch (i = i + 1) {
+  case 0: print "zero";
+  case 2: print "two";
+  case 3: print "three";
+  default: print "default"; // expect: default
+}
+print i; // expect: 1

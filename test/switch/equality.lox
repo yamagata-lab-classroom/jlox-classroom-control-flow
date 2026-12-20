@@ -1,0 +1,11 @@
+switch (1) {
+  case "1": print "string";
+  case true: print "bool";
+  case 1: print "number"; // expect: number
+}
+
+switch (nil) {
+  case false: print "false";
+  case 0: print "zero";
+  case nil: print "nil"; // expect: nil
+}

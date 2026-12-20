@@ -1,0 +1,5 @@
+switch (3) {
+  case 1: print "one";
+  case 2: print "two";
+  case 3: print "three"; // expect: three
+}

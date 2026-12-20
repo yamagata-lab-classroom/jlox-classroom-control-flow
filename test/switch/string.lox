@@ -1,0 +1,5 @@
+switch ("b" + "c") {
+  case "a": print "a";
+  case "bc": print "bc"; // expect: bc
+  case "c": print "c";
+}

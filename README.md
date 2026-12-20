@@ -42,12 +42,14 @@ java -cp target/classes:target/test-classes loxtest.LoxTestRunner test
 
 最後の引数にはディレクトリかファイルを指定します（`test/if` など）。
 最後に失敗したテストの数が表示されます。
+`test/switch/` は課題（`switch` 文）のテストなので、課題を終えるまでは失敗します。
 
 ## ファイルの置き場所
 
 - `src/main/java/com/craftinginterpreters/lox/`：jlox のコード（本のコード）
 - `test/`：本のテストのうち、9章の時点の jlox で動かせるもの。
   `// expect:` の後に、その行で出力されるはずの値が書いてあります。
+- `test/switch/`：課題（`switch` 文）のテスト
 - `examples/`：Lox のプログラムの例
 - `src/test/java/loxtest/LoxTestRunner.java`：`test/` のテストを実行するプログラム
 

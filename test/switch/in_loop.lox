@@ -1,0 +1,8 @@
+for (var i = 0; i < 3; i = i + 1) {
+  switch (i) {
+    case 0: print "zero"; // expect: zero
+    case 1: print "one"; // expect: one
+    default: print "many"; // expect: many
+  }
+}
+print "done"; // expect: done

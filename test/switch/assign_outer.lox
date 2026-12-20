@@ -1,0 +1,5 @@
+var x = "before";
+switch (1) {
+  case 1: x = "after";
+}
+print x; // expect: after

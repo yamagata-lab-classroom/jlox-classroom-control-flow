@@ -1,0 +1,7 @@
+var n = 0;
+switch (2) {
+  case n = n + 1: print "a";
+  case n = n + 1: print "b"; // expect: b
+  case n = n + 1: print "c";
+}
+print n; // expect: 2

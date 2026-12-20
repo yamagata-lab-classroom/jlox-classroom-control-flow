@@ -1,0 +1,11 @@
+var a = 1;
+switch (2) {
+  case 1:
+    print "one";
+  case 2:
+    print "two"; // expect: two
+    a = a + 10;
+    print a; // expect: 11
+  default:
+    print "default";
+}

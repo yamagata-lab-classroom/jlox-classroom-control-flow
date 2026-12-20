@@ -1,7 +1,7 @@
 This repository combines code from two sources. All of it is distributed
 under the MIT License below.
 
-- src/main/java/com/craftinginterpreters/, test/
+- src/main/java/com/craftinginterpreters/, test/ (except test/switch/)
   From "Crafting Interpreters" (https://github.com/munificent/craftinginterpreters).
   In that repository, files with the extensions .java and .lox are under the
   MIT License; only such files are included here.

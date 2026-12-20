@@ -1,0 +1,6 @@
+var n = 2;
+switch (n * 3) {
+  case n: print "n";
+  case n + n: print "n + n";
+  case n * 3: print "n * 3"; // expect: n * 3
+}
