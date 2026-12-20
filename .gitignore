@@ -5,3 +5,4 @@ jlox.iml
 *.xml
 .sdkmanrc
 target/*
+submission*.txt
