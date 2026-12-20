@@ -13,18 +13,15 @@ esac
 name=$(basename "$url")
 owner=$(basename "$(dirname "$url")")
 
-case "$name" in
-  jlox-classroom-control-flow-[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]) ;;
-  *)
-    echo "リポジトリの名前が jlox-classroom-control-flow-学籍番号 になっていません（今の名前：${name}）。"
-    echo "GitHub でリポジトリの名前を変えてから、次の行の「学籍番号」を自分の学籍番号に変えて打ってください。"
-    echo
-    echo "git remote set-url origin https://github.com/${owner}/jlox-classroom-control-flow-学籍番号"
-    echo
-    echo "そのあとで、もう一度 bash make-submission.sh を実行してください。"
-    exit 1
-    ;;
-esac
+if ! [[ "$name" =~ ^jlox-classroom-control-flow-[0-9]+$ ]]; then
+  echo "リポジトリの名前が jlox-classroom-control-flow-学籍番号 になっていません（今の名前：${name}）。"
+  echo "GitHub でリポジトリの名前を変えてから、次の行の「学籍番号」を自分の学籍番号に変えて打ってください。"
+  echo
+  echo "git remote set-url origin https://github.com/${owner}/jlox-classroom-control-flow-学籍番号"
+  echo
+  echo "そのあとで、もう一度 bash make-submission.sh を実行してください。"
+  exit 1
+fi
 
 if [ -n "$(git status --porcelain)" ]; then
   echo "コミットしていない変更があります。git add と git commit をしてから、もう一度実行してください。"
